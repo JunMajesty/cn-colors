@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>中国传统色 · 24 色</title>
+  <meta name="description" content="中国传统色彩名与色值对照，可点击复制 HEX 与 RGB。">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    body { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .cn-banner { background:#2b2b2b; color:#d4d4d4; padding:10px 16px; font-size:12px; display:flex; gap:14px; flex-wrap:wrap; }
+    .cn-banner a { color:#d4a373; }
+    .cn-banner-desc { color:#8f8f8f; }
+    .cl-hero { background:linear-gradient(135deg,#8c1c13 0%,#b45309 35%,#0f766e 70%,#4338ca 100%); color:#fff; padding:74px 24px 66px; text-align:center; }
+    .cl-hero h1 { font-size:42px; margin:0 0 12px; letter-spacing:8px; }
+    .cl-hero p { max-width:680px; margin:0 auto; line-height:1.95; color:rgba(255,255,255,.9); }
+    .cl-hero .cl-count { display:inline-block; margin-top:26px; padding:8px 22px; border:1px solid rgba(255,255,255,.5); border-radius:30px; font-size:14px; }
+    .cl-main { max-width:1120px; margin:0 auto; padding:56px 24px 70px; }
+    .cl-h2 { text-align:center; font-size:29px; letter-spacing:4px; margin:0 0 8px; }
+    .cl-sub { text-align:center; color:#6b7280; margin:0 0 34px; font-size:14px; }
+    .sw-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:22px; }
+    .sw-card { background:#fff; border:1px solid #e5e7eb; border-radius:12px; overflow:hidden; transition:.2s; }
+    .sw-card:hover { transform:translateY(-4px); box-shadow:0 12px 26px rgba(0,0,0,.1); }
+    .sw-chip { height:120px; position:relative; cursor:pointer; display:flex; align-items:flex-end; justify-content:center; padding-bottom:8px; }
+    .sw-chip-hex { background:rgba(0,0,0,.42); color:#fff; font-size:11px; padding:2px 8px; border-radius:4px; font-family:ui-monospace,Menlo,monospace; }
+    .sw-card h3 { margin:14px 16px 4px; font-size:19px; }
+    .sw-rgb { margin:0 16px; font-size:12px; color:#8c8c8c; font-family:ui-monospace,Menlo,monospace; }
+    .sw-card p { margin:8px 16px 16px; font-size:13px; line-height:1.8; color:#595959; }
+    .cl-toast { position:fixed; left:50%; bottom:38px; transform:translateX(-50%) translateY(20px); background:#111; color:#fff; padding:10px 22px; border-radius:22px; font-size:14px; opacity:0; pointer-events:none; transition:.25s; z-index:99; }
+    .cl-toast.show { opacity:1; transform:translateX(-50%) translateY(0); }
+    .cl-note { max-width:1120px; margin:0 auto; padding:0 24px 60px; font-size:13px; color:#6b7280; line-height:2; }
+    .cl-note h3 { color:#111827; font-size:16px; }
+    .cl-note ul { padding-left:20px; }
+  </style>
+</head>
+<body>
+  <div class="cn-banner"><span>本站内容基于开源项目 <a href="https://github.com/diegovr7/creative-agency" target="_blank" rel="noopener">diegovr7/creative-agency</a> 改造 · MIT 许可</span><span class="cn-banner-desc">栅格与卡片风格参考 Creative Agency 模板，色彩内容为原创整理</span></div>
+
+  <section class="cl-hero">
+    <h1>中国传统色</h1>
+    <p>中国传统色彩多取自草木、矿物与天光——朱砂自辰砂、竹青自竹节、月白取月光映水。这些名字不是编号，是一段被反复吟咏的东方色谱。</p>
+    <div class="cl-count">本站收录 24 色 · 点击色块复制色值</div>
+  </section>
+
+  <div class="cl-main">
+    <h2 class="cl-h2">色谱</h2>
+    <p class="cl-sub">点击任一色块，即可复制其 HEX 与 RGB 值</p>
+    <div class="sw-grid">
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#FF4C00" data-hex="#FF4C00" data-rgb="255,76,0" data-name="朱红" title="点击复制 #FF4C00">
+          <span class="sw-chip-hex">#FF4C00</span>
+        </div>
+        <h3>朱红</h3>
+        <div class="sw-rgb">rgb(255,76,0)</div>
+        <p>中国红最经典的代表，象征富贵。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#FF461F" data-hex="#FF461F" data-rgb="255,70,31" data-name="朱砂" title="点击复制 #FF461F">
+          <span class="sw-chip-hex">#FF461F</span>
+        </div>
+        <h3>朱砂</h3>
+        <div class="sw-rgb">rgb(255,70,31)</div>
+        <p>传统画作中的圣红。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#9D2933" data-hex="#9D2933" data-rgb="157,41,51" data-name="胭脂" title="点击复制 #9D2933">
+          <span class="sw-chip-hex">#9D2933</span>
+        </div>
+        <h3>胭脂</h3>
+        <div class="sw-rgb">rgb(157,41,51)</div>
+        <p>传统化妆之色，"胭脂泪，相留醉，几时重"。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#C83C23" data-hex="#C83C23" data-rgb="200,60,35" data-name="绯红" title="点击复制 #C83C23">
+          <span class="sw-chip-hex">#C83C23</span>
+        </div>
+        <h3>绯红</h3>
+        <div class="sw-rgb">rgb(200,60,35)</div>
+        <p>高贵深红。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#FAD069" data-hex="#FAD069" data-rgb="250,208,105" data-name="明黄" title="点击复制 #FAD069">
+          <span class="sw-chip-hex">#FAD069</span>
+        </div>
+        <h3>明黄</h3>
+        <div class="sw-rgb">rgb(250,208,105)</div>
+        <p>皇家专用色，明代皇帝常服之色。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#FFA631" data-hex="#FFA631" data-rgb="255,166,49" data-name="杏黄" title="点击复制 #FFA631">
+          <span class="sw-chip-hex">#FFA631</span>
+        </div>
+        <h3>杏黄</h3>
+        <div class="sw-rgb">rgb(255,166,49)</div>
+        <p>熟杏果实的颜色。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#D9B611" data-hex="#D9B611" data-rgb="217,182,17" data-name="秋香" title="点击复制 #D9B611">
+          <span class="sw-chip-hex">#D9B611</span>
+        </div>
+        <h3>秋香</h3>
+        <div class="sw-rgb">rgb(217,182,17)</div>
+        <p>暗淡轻黄体性柔，情疏迹远只香留。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#F0C239" data-hex="#F0C239" data-rgb="240,194,57" data-name="缃色" title="点击复制 #F0C239">
+          <span class="sw-chip-hex">#F0C239</span>
+        </div>
+        <h3>缃色</h3>
+        <div class="sw-rgb">rgb(240,194,57)</div>
+        <p>“缃”为浅黄，是佛经中形容衣色的常用词。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#F2DE76" data-hex="#F2DE76" data-rgb="242,222,118" data-name="藤黄" title="点击复制 #F2DE76">
+          <span class="sw-chip-hex">#F2DE76</span>
+        </div>
+        <h3>藤黄</h3>
+        <div class="sw-rgb">rgb(242,222,118)</div>
+        <p>传统国画颜料，来自藤黄树的树脂。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#789262" data-hex="#789262" data-rgb="120,146,98" data-name="竹青" title="点击复制 #789262">
+          <span class="sw-chip-hex">#789262</span>
+        </div>
+        <h3>竹青</h3>
+        <div class="sw-rgb">rgb(120,146,98)</div>
+        <p>竹色溪下绿，荷花镜里香。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#BCE672" data-hex="#BCE672" data-rgb="188,230,114" data-name="松花" title="点击复制 #BCE672">
+          <span class="sw-chip-hex">#BCE672</span>
+        </div>
+        <h3>松花</h3>
+        <div class="sw-rgb">rgb(188,230,114)</div>
+        <p>轻盈明快的嫩黄绿色。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#1685A9" data-hex="#1685A9" data-rgb="22,133,169" data-name="石青" title="点击复制 #1685A9">
+          <span class="sw-chip-hex">#1685A9</span>
+        </div>
+        <h3>石青</h3>
+        <div class="sw-rgb">rgb(22,133,169)</div>
+        <p>雨过天青云破处。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#4A5E82" data-hex="#4A5E82" data-rgb="74,94,130" data-name="天青" title="点击复制 #4A5E82">
+          <span class="sw-chip-hex">#4A5E82</span>
+        </div>
+        <h3>天青</h3>
+        <div class="sw-rgb">rgb(74,94,130)</div>
+        <p>雨过天青的沉静蓝。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#065279" data-hex="#065279" data-rgb="6,82,121" data-name="靛蓝" title="点击复制 #065279">
+          <span class="sw-chip-hex">#065279</span>
+        </div>
+        <h3>靛蓝</h3>
+        <div class="sw-rgb">rgb(6,82,121)</div>
+        <p>青，取之于蓝，而青于蓝。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#425066" data-hex="#425066" data-rgb="66,80,102" data-name="黛蓝" title="点击复制 #425066">
+          <span class="sw-chip-hex">#425066</span>
+        </div>
+        <h3>黛蓝</h3>
+        <div class="sw-rgb">rgb(66,80,102)</div>
+        <p>远山如黛。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#4A4266" data-hex="#4A4266" data-rgb="74,66,102" data-name="黛色" title="点击复制 #4A4266">
+          <span class="sw-chip-hex">#4A4266</span>
+        </div>
+        <h3>黛色</h3>
+        <div class="sw-rgb">rgb(74,66,102)</div>
+        <p>青黑之色，形容眉黛。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#D6ECF0" data-hex="#D6ECF0" data-rgb="214,236,240" data-name="月白" title="点击复制 #D6ECF0">
+          <span class="sw-chip-hex">#D6ECF0</span>
+        </div>
+        <h3>月白</h3>
+        <div class="sw-rgb">rgb(214,236,240)</div>
+        <p>月光洒下的淡淡青白。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#E4C6D0" data-hex="#E4C6D0" data-rgb="228,198,208" data-name="藕荷" title="点击复制 #E4C6D0">
+          <span class="sw-chip-hex">#E4C6D0</span>
+        </div>
+        <h3>藕荷</h3>
+        <div class="sw-rgb">rgb(228,198,208)</div>
+        <p>温柔的淡紫色。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#622A1D" data-hex="#622A1D" data-rgb="98,42,29" data-name="玄色" title="点击复制 #622A1D">
+          <span class="sw-chip-hex">#622A1D</span>
+        </div>
+        <h3>玄色</h3>
+        <div class="sw-rgb">rgb(98,42,29)</div>
+        <p>天地玄黄，宇宙洪荒。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#50616D" data-hex="#50616D" data-rgb="80,97,109" data-name="墨色" title="点击复制 #50616D">
+          <span class="sw-chip-hex">#50616D</span>
+        </div>
+        <h3>墨色</h3>
+        <div class="sw-rgb">rgb(80,97,109)</div>
+        <p>传统墨色。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#424C50" data-hex="#424C50" data-rgb="66,76,80" data-name="鸦青" title="点击复制 #424C50">
+          <span class="sw-chip-hex">#424C50</span>
+        </div>
+        <h3>鸦青</h3>
+        <div class="sw-rgb">rgb(66,76,80)</div>
+        <p>鸦羽的黑青色。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#B35C44" data-hex="#B35C44" data-rgb="179,92,68" data-name="檀色" title="点击复制 #B35C44">
+          <span class="sw-chip-hex">#B35C44</span>
+        </div>
+        <h3>檀色</h3>
+        <div class="sw-rgb">rgb(179,92,68)</div>
+        <p>檀木之色。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#CA6924" data-hex="#CA6924" data-rgb="202,105,36" data-name="琥珀" title="点击复制 #CA6924">
+          <span class="sw-chip-hex">#CA6924</span>
+        </div>
+        <h3>琥珀</h3>
+        <div class="sw-rgb">rgb(202,105,36)</div>
+        <p>千万年树脂化石色。</p>
+      </div>
+      <div class="sw-card">
+        <div class="sw-chip" style="background:#8C4356" data-hex="#8C4356" data-rgb="140,67,86" data-name="荼色" title="点击复制 #8C4356">
+          <span class="sw-chip-hex">#8C4356</span>
+        </div>
+        <h3>荼色</h3>
+        <div class="sw-rgb">rgb(140,67,86)</div>
+        <p>深红褐色。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="cl-note">
+    <h3>关于色值</h3>
+    <ul>
+      <li>本站色值取自公开流传的中国传统色色卡（多源自《中国传统色》相关整理与故宫色、敦煌色研究资料），同一色名在不同来源可能存在细微色差，本表采用较通行的口径。</li>
+      <li>RGB 表示为便于复制的逗号分隔形式，如 rgb(157,41,51)。</li>
+      <li>本站对模板的改动见 README.md；上游 LICENSE 完整保留。</li>
+    </ul>
+  </div>
+
+  <div class="cl-toast" id="toast">已复制</div>
+  <script>
+    const toast = document.getElementById('toast');
+    let t;
+    document.querySelectorAll('.sw-chip').forEach(function(el) {
+      el.addEventListener('click', function() {
+        const hex = el.dataset.hex, name = el.dataset.name, rgb = el.dataset.rgb;
+        const txt = name + '  ' + hex + '  rgb(' + rgb + ')';
+        const done = function() {
+          toast.textContent = '已复制：' + txt;
+          toast.classList.add('show');
+          clearTimeout(t);
+          t = setTimeout(function() { toast.classList.remove('show'); }, 1800);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(txt).then(done, function() { fallback(el, txt, done); });
+        } else { fallback(el, txt, done); }
+      });
+    });
+    function fallback(el, txt, done) {
+      const ta = document.createElement('textarea');
+      ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast.textContent = txt; toast.classList.add('show'); }
+      document.body.removeChild(ta);
+    }
+  </script>
+</body>
+</html>
